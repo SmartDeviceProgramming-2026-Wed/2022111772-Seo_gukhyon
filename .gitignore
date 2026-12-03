@@ -35,3 +35,6 @@ Desktop.ini
 *.jks
 *.keystore
 
+
+# 팀원 배포용 파일(APK, 설치 방법) - 드라이브/드롭박스에 올리는 용도
+dist/
